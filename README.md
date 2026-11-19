@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/OpenMotion-Logo.png" alt="OpenMotion Logo">
+<img src="./assets/YawarMotion-Logo.png" alt="YawarMotion Logo">
 
-# OpenMotion
+# YawarMotion
 
 ### The AI-Native Motion Runtime. 🕹️
 
@@ -10,12 +10,12 @@
 
 **Animations that live in real web pages and videos — conversational, composable, queryable, and reusable by any AI agent.**
 
-> Motion that runs where it ships. OpenMotion is a motion runtime: a live web-native execution surface paired with a complete motion graphics engine — motion blur, null objects, trim paths, repeaters, echoes, time remapping — with checkpoint-rollback semantics, full-text search across every entity, plan-then-execute orchestration, and an MCP-native agent surface. You stretch, bounce, and squash your ideas; the runtime keeps them alive, queryable, and reversible.
+> Motion that runs where it ships. YawarMotion is a motion runtime: a live web-native execution surface paired with a complete motion graphics engine — motion blur, null objects, trim paths, repeaters, echoes, time remapping — with checkpoint-rollback semantics, full-text search across every entity, plan-then-execute orchestration, and an MCP-native agent surface. You stretch, bounce, and squash your ideas; the runtime keeps them alive, queryable, and reversible.
 
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Stars](https://img.shields.io/github/stars/Yuan-ManX/open-motion?style=social)
+![Stars](https://img.shields.io/github/stars/Yuan-ManX/yawar-motion?style=social)
 
 #### [English](./README.md) | [中文文档](./README_CN.md)
 
@@ -24,14 +24,14 @@
 
 ## Overview
 
-OpenMotion is a motion runtime — not a design tool with a preview window, but an execution surface where motion lives natively. Instead of a timeline you stare at, you program a runtime: you talk to a motion agent that builds, tunes, and ships animations inside the very medium where they run — HTML and video. Every template is alive the moment you select it; every component can be re-shaped in natural language; every motion you craft can be packaged as a **skill** and handed to any AI for reuse. Every mutation is checkpointed, every entity is searchable, every plan is reviewable and cancellable.
+YawarMotion is a motion runtime — not a design tool with a preview window, but an execution surface where motion lives natively. Instead of a timeline you stare at, you program a runtime: you talk to a motion agent that builds, tunes, and ships animations inside the very medium where they run — HTML and video. Every template is alive the moment you select it; every component can be re-shaped in natural language; every motion you craft can be packaged as a **skill** and handed to any AI for reuse. Every mutation is checkpointed, every entity is searchable, every plan is reviewable and cancellable.
 
 It is motion as a living, programmable, transactional artifact — not a static file.
 
 
-## Why OpenMotion
+## Why YawarMotion
 
-Traditional motion tools split into two camps: web-canvas tools that stop at simple transitions, and timeline-heavy motion graphics suites that live behind export pipelines. OpenMotion closes that gap with an original architecture: a living, web-native canvas where animations run where they ship, paired with a complete motion graphics engine authored from first principles — motion blur, null objects, trim paths, repeaters, echoes, time remapping, layer effects. All of it, native to the browser, native to AI.
+Traditional motion tools split into two camps: web-canvas tools that stop at simple transitions, and timeline-heavy motion graphics suites that live behind export pipelines. YawarMotion closes that gap with an original architecture: a living, web-native canvas where animations run where they ship, paired with a complete motion graphics engine authored from first principles — motion blur, null objects, trim paths, repeaters, echoes, time remapping, layer effects. All of it, native to the browser, native to AI.
 
 What makes it a **runtime** — not just a tool — is the infrastructure underneath: checkpoint-rollback semantics make every mutation reversible; FTS5 full-text search makes every project, component, message, memory, and skill queryable; plan-then-execute orchestration makes complex multi-step operations reviewable and cancellable; an MCP-native surface makes the runtime programmable by any external agent. A design tool produces files. A runtime hosts live, addressable, transactional state.
 
@@ -92,15 +92,15 @@ Six original systems that turn motion into a queryable, breedable, narratable, s
 - **MCP-native.** External agents program the runtime through the Model Context Protocol — motion as a first-class agent surface.
 
 ### Agent-native by design
-OpenMotion is built to be driven by AI agents, not merely used by humans. The Agent doesn't just edit keyframes; it runs variation engines, extracts motion DNA, transfers styles, critiques structural quality, generates narrative sequences, tracks genealogy, synthesizes hybrid motion, and auto-remediates accessibility violations — all through conversational intent.
+YawarMotion is built to be driven by AI agents, not merely used by humans. The Agent doesn't just edit keyframes; it runs variation engines, extracts motion DNA, transfers styles, critiques structural quality, generates narrative sequences, tracks genealogy, synthesizes hybrid motion, and auto-remediates accessibility violations — all through conversational intent.
 
 
 ## Getting Started
 
 ```bash
 # Clone the repository
-git clone https://github.com/Yuan-ManX/open-motion.git
-cd open-motion
+git clone https://github.com/Yuan-ManX/yawar-motion.git
+cd yawar-motion
 
 npm install
 
@@ -110,7 +110,7 @@ npm run dev
 
 ## Architecture
 
-OpenMotion is organized around five founding pillars — four product surfaces plus the runtime infrastructure that makes them transactional, queryable, and programmable:
+YawarMotion is organized around five founding pillars — four product surfaces plus the runtime infrastructure that makes them transactional, queryable, and programmable:
 
 | Pillar | Responsibility |
 | --- | --- |
@@ -129,14 +129,14 @@ Contributions are welcome! Please read our contributing guidelines before submit
 
 ## License
 
-OpenMotion is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
+YawarMotion is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
 
 ## ⭐ Star History
 
 If you like this project, please ⭐ star the repo. Your support helps us grow!
 
 <p align="center">
-  <a href="https://star-history.com/#Yuan-ManX/open-motion&Date">
-    <img src="https://api.star-history.com/svg?repos=Yuan-ManX/open-motion&type=Date" />
+  <a href="https://star-history.com/#Yuan-ManX/yawar-motion&Date">
+    <img src="https://api.star-history.com/svg?repos=Yuan-ManX/yawar-motion&type=Date" />
   </a>
 </p>

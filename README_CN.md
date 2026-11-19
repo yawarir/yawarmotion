@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="./assets/OpenMotion-Logo.png" alt="OpenMotion Logo">
+<img src="./assets/YawarMotion-Logo.png" alt="YawarMotion Logo">
 
-# OpenMotion
+# YawarMotion
 
 **AI 原生的动效运行时。**
 **开源动效运行时 —— 活的 Web 画布融合自研专业动效图形引擎，事务化、可编程。**
 
 **动效活在真实的网页与视频里 —— 可对话修改、可组合、可全文检索、可被任意 AI Agent 复用。**
 
-> 动效在哪里运行，就在哪里交付。OpenMotion 是一个动效运行时：一张活的 Web 原生执行表面，配以完整的动效图形引擎——动态模糊、空对象、路径修剪、重复器、运动拖尾、时间重映射——内建检查点回滚语义、跨实体的全文检索、先规划后执行的编排，以及 MCP 原生的 Agent 表面。你尽情拉伸、弹跳、挤压你的想法；运行时让它们保持存活、可检索、可回溯。
+> 动效在哪里运行，就在哪里交付。YawarMotion 是一个动效运行时：一张活的 Web 原生执行表面，配以完整的动效图形引擎——动态模糊、空对象、路径修剪、重复器、运动拖尾、时间重映射——内建检查点回滚语义、跨实体的全文检索、先规划后执行的编排，以及 MCP 原生的 Agent 表面。你尽情拉伸、弹跳、挤压你的想法；运行时让它们保持存活、可检索、可回溯。
 
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Stars](https://img.shields.io/github/stars/Yuan-ManX/open-motion?style=social)
+![Stars](https://img.shields.io/github/stars/Yuan-ManX/yawar-motion?style=social)
 
 #### [English](./README.md) | [中文文档](./README_CN.md)
 
@@ -23,14 +23,14 @@
 
 ## 概览
 
-OpenMotion 是一个动效运行时——不是一个带预览窗口的设计工具，而是一片动效原生存活的执行表面。你不再面对一条只能凝视的时间轴，而是编程一个运行时：与动效 Agent 对话，它在动效真正运行的地方——HTML 与视频——构建、调优、交付。每一个模板在被选中的瞬间即已存活；每一个组件都可以用自然语言重塑；你打磨出的每一段动效，都能被打包成 **skill**，交给任意 AI 复用。每一次变更都被检查点守护，每一个实体都可被检索，每一个计划都可审视、可取消。
+YawarMotion 是一个动效运行时——不是一个带预览窗口的设计工具，而是一片动效原生存活的执行表面。你不再面对一条只能凝视的时间轴，而是编程一个运行时：与动效 Agent 对话，它在动效真正运行的地方——HTML 与视频——构建、调优、交付。每一个模板在被选中的瞬间即已存活；每一个组件都可以用自然语言重塑；你打磨出的每一段动效，都能被打包成 **skill**，交给任意 AI 复用。每一次变更都被检查点守护，每一个实体都可被检索，每一个计划都可审视、可取消。
 
 动效在这里是活的、可编程的、事务化的产物——而非静态文件。
 
 
-## 为什么是 OpenMotion
+## 为什么是 YawarMotion
 
-传统动效工具分裂为两个阵营：网页画布工具止步于简单转场，时间轴厚重的动效图形套件则困在导出管线之后。OpenMotion 以原创架构闭合这条裂缝：一张活的、Web 原生画布——动效在哪里运行，就在哪里交付——配以从第一性原理自研的完整动效图形引擎：动态模糊、空对象、路径修剪、重复器、运动拖尾、时间重映射、图层效果。全部浏览器原生，全部 AI 原生。
+传统动效工具分裂为两个阵营：网页画布工具止步于简单转场，时间轴厚重的动效图形套件则困在导出管线之后。YawarMotion 以原创架构闭合这条裂缝：一张活的、Web 原生画布——动效在哪里运行，就在哪里交付——配以从第一性原理自研的完整动效图形引擎：动态模糊、空对象、路径修剪、重复器、运动拖尾、时间重映射、图层效果。全部浏览器原生，全部 AI 原生。
 
 让它成为**运行时**——而非工具——的是底层基础设施：检查点回滚语义让每一次变更都可逆；FTS5 全文检索让每一个项目、组件、消息、记忆与 skill 都可被查询；先规划后执行的编排让复杂多步操作可审视、可取消；MCP 原生表面让运行时可被任意外部 Agent 编程。设计工具产出文件。运行时托管活的、可寻址的、事务化的状态。
 
@@ -91,15 +91,15 @@ OpenMotion 是一个动效运行时——不是一个带预览窗口的设计工
 - **MCP 原生。** 外部 Agent 通过 Model Context Protocol 编程运行时——动效作为头等 Agent 表面。
 
 ### 天生为 Agent 设计
-OpenMotion 从一开始就为被 AI Agent 驱动而构建，而非仅供人类操作。Agent 不仅编辑关键帧——它运行变体引擎、提取动效 DNA、跨组件迁移风格、评审结构质量、生成叙事序列、追踪谱系、从多源合成杂交动效、一键自愈可达性违规——全部通过对话意图完成。
+YawarMotion 从一开始就为被 AI Agent 驱动而构建，而非仅供人类操作。Agent 不仅编辑关键帧——它运行变体引擎、提取动效 DNA、跨组件迁移风格、评审结构质量、生成叙事序列、追踪谱系、从多源合成杂交动效、一键自愈可达性违规——全部通过对话意图完成。
 
 
 ## 快速开始
 
 ```bash
 # 克隆仓库
-git clone https://github.com/Yuan-ManX/open-motion.git
-cd open-motion
+git clone https://github.com/Yuan-ManX/yawar-motion.git
+cd yawar-motion
 
 npm install
 
@@ -110,7 +110,7 @@ npm run dev
 
 ## 架构
 
-OpenMotion 围绕五大奠基支柱组织——四大产品表面，加上让它们事务化、可检索、可编程的运行时基础设施：
+YawarMotion 围绕五大奠基支柱组织——四大产品表面，加上让它们事务化、可检索、可编程的运行时基础设施：
 
 | 支柱 | 职责 |
 | --- | --- |
@@ -130,14 +130,14 @@ OpenMotion 围绕五大奠基支柱组织——四大产品表面，加上让它
 
 ## 许可证
 
-OpenMotion 采用MIT许可证。详见 [LICENSE](./LICENSE)。
+YawarMotion 采用MIT许可证。详见 [LICENSE](./LICENSE)。
 
 ## Star历史
 
 如果你喜欢这个项目，请⭐给仓库加星。你的支持帮助我们成长！
 
 <p align="center">
-  <a href="https://star-history.com/#Yuan-ManX/open-motion&Date">
-    <img src="https://api.star-history.com/svg?repos=Yuan-ManX/open-motion&type=Date" />
+  <a href="https://star-history.com/#Yuan-ManX/yawar-motion&Date">
+    <img src="https://api.star-history.com/svg?repos=Yuan-ManX/yawar-motion&type=Date" />
   </a>
 </p>

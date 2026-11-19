@@ -57,7 +57,7 @@ export function CTA() {
               </div>
 
               <p className="font-mono text-sm text-mist max-w-xl mx-auto mb-10 leading-relaxed">
-                Whether you're motion-curious or an easing expert, OpenMotion lets you
+                Whether you're motion-curious or an easing expert, YawarMotion lets you
                 stretch, bounce, and squash your ideas — then ship them as living artifacts
                 and reusable skills.
               </p>
@@ -68,7 +68,7 @@ export function CTA() {
                   Launch Editor
                   <ArrowRight className="w-4 h-4" />
                 </MagneticButton>
-                <MagneticButton href="https://github.com/Yuan-ManX/open-motion" variant="secondary" strength={0.2}>
+                <MagneticButton href="https://github.com/Yuan-ManX/yawar-motion" variant="secondary" strength={0.2}>
                   <Github className="w-4 h-4" />
                   Star on GitHub
                 </MagneticButton>

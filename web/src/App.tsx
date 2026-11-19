@@ -35,14 +35,14 @@ export default function App() {
             >
               <span className="text-sm">≣</span>
             </button>
-            <span className="text-sm font-semibold tracking-tight">OpenMotion</span>
+            <span className="text-sm font-semibold tracking-tight">YawarMotion</span>
             <span className="text-[10px] text-gray-600">AI-Native Motion Design Platform</span>
           </div>
         </nav>
 
         {!ok && (
           <div className="bg-red-950/60 border-b border-red-900 px-4 py-1.5 text-xs text-red-300 text-center">
-            Backend unavailable on :7000 — start it with `npm -w @openmotion/server run dev`.
+            Backend unavailable on :7000 — start it with `npm -w @yawarmotion/server run dev`.
           </div>
         )}
 

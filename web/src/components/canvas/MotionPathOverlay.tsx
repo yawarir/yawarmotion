@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { useProjectStore } from "../../store/projectStore.js";
 import { useUiStore } from "../../store/uiStore.js";
-import type { Keyframe, MotionComponent } from "@openmotion/shared";
+import type { Keyframe, MotionComponent } from "@yawarmotion/shared";
 
 /** Parse a numeric value from a keyframe property (may be number or string). */
 function num(v: unknown, fallback = 0): number {

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useProjectStore } from "../../store/projectStore.js";
 import { useUiStore } from "../../store/uiStore.js";
 import * as api from "../../api/endpoints.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 function parsePx(v: unknown, fallback = 0): number {
   if (typeof v === "number") return v;

@@ -1,4 +1,4 @@
-import type { MotionComponent, Easing } from "@openmotion/shared";
+import type { MotionComponent, Easing } from "@yawarmotion/shared";
 
 /** Classify an easing into a short DNA token. */
 function easingDnaToken(e: Easing | undefined): string {

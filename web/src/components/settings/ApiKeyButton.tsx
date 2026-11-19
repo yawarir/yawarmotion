@@ -33,7 +33,7 @@ export function ApiKeyButton() {
         <div className="absolute right-0 top-full mt-1 z-50 w-64 rounded-lg border border-edge bg-panel p-3 shadow-xl">
           <div className="text-xs text-gray-400 mb-2">API Key</div>
           <p className="text-[10px] text-gray-600 mb-2">
-            Required only when the server sets <code className="text-gray-500">OPENMOTION_API_KEY</code>.
+            Required only when the server sets <code className="text-gray-500">YAWARMOTION_API_KEY</code>.
           </p>
           <input
             type="password"

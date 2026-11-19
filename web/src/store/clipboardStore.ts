@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 interface ClipboardEntry {
   name: string;

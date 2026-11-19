@@ -3,7 +3,7 @@ import { useProjectStore } from "../../store/projectStore.js";
 import { useChatStore } from "../../store/chatStore.js";
 import type { AnalyzeAllResult } from "../../api/endpoints.js";
 
-// Engine definitions — each maps to an original OpenMotion analysis module.
+// Engine definitions — each maps to an original YawarMotion analysis module.
 type EngineId =
   | "physics" | "linguistics" | "cinema"
   | "astronomy" | "chemistry" | "musicology" | "botany" | "geology"
@@ -95,12 +95,12 @@ function extractMetrics(result: AnalysisResult): Array<{ label: string; value: s
 }
 
 function getAuthHeaders(): Record<string, string> {
-  const key = typeof localStorage !== "undefined" ? localStorage.getItem("openmotion_api_key") : null;
+  const key = typeof localStorage !== "undefined" ? localStorage.getItem("yawarmotion_api_key") : null;
   return key ? { "X-API-Key": key } : {};
 }
 
 /**
- * AnalysisEnginesPanel — unified entry point for OpenMotion's original
+ * AnalysisEnginesPanel — unified entry point for YawarMotion's original
  * metaphor-based motion analysis engines. Each engine interprets a motion
  * composition through a distinct disciplinary lens, producing a structured
  * report and a human-readable summary.

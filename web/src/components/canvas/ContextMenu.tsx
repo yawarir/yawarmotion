@@ -4,7 +4,7 @@ import { useProjectStore } from "../../store/projectStore.js";
 import { useClipboardStore } from "../../store/clipboardStore.js";
 import { useChatStore } from "../../store/chatStore.js";
 import * as api from "../../api/endpoints.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 interface MenuItem {
   label: string;

@@ -1,5 +1,5 @@
 import { useEffect, useState, useMemo, useCallback } from "react";
-import type { Template } from "@openmotion/shared";
+import type { Template } from "@yawarmotion/shared";
 import * as api from "../../api/endpoints.js";
 import type { PresetPack, CatalogSearchResult, CatalogSummary } from "../../api/endpoints.js";
 import { useProjectStore } from "../../store/projectStore.js";

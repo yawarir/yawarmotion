@@ -1,5 +1,5 @@
 import React, { useMemo } from "react";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 // Inference rules mapping common property inflections to AI-suggested
 // easing archetypes. All heuristics are deterministic and simulation-safe.

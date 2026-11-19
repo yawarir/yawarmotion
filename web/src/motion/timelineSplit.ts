@@ -8,7 +8,7 @@
  * the canvas overlay uses for multi-component alignment.
  */
 
-import type { Keyframe, MotionComponent } from "@openmotion/shared";
+import type { Keyframe, MotionComponent } from "@yawarmotion/shared";
 
 // ---------------------------------------------------------------------------
 // Keyframe interpolation (for the split tool)

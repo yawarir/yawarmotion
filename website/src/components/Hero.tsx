@@ -5,7 +5,7 @@ import { InkBrush } from "./shared/InkBrush";
 import { InkWaves } from "./shared/InkWaves";
 import { StaggerReveal } from "./shared/Reveal";
 
-const TITLE_TEXT = "OpenMotion";
+const TITLE_TEXT = "YawarMotion";
 
 function useTypewriter(text: string, speed = 80, startDelay = 300) {
   const [displayed, setDisplayed] = useState("");
@@ -199,7 +199,7 @@ export function Hero() {
             Launch Editor
             <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
           </MagneticButton>
-          <MagneticButton href="https://github.com/Yuan-ManX/open-motion" variant="secondary" strength={0.2}>
+          <MagneticButton href="https://github.com/Yuan-ManX/yawar-motion" variant="secondary" strength={0.2}>
             <Github className="w-4 h-4" />
             View Source
           </MagneticButton>

@@ -1,6 +1,6 @@
 /** Smart alignment guide computation shared by canvas drag handlers. */
 
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 import type { SmartGuide } from "../store/uiStore.js";
 
 export interface Box {

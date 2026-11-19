@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 export default defineConfig({
   plugins: [react()],
   optimizeDeps: {
-    exclude: ["@openmotion/shared"],
+    exclude: ["@yawarmotion/shared"],
   },
   server: {
     port: 4000,

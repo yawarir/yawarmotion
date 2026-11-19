@@ -53,7 +53,7 @@ export function Navbar() {
         {/* 右侧操作 */}
         <div className="flex items-center gap-2">
           <a
-            href="https://github.com/Yuan-ManX/open-motion"
+            href="https://github.com/Yuan-ManX/yawar-motion"
             target="_blank"
             rel="noreferrer"
             className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-mono text-mist border border-paper/[0.08] hover:border-paper/[0.2] hover:bg-paper/[0.03] transition-all duration-300"

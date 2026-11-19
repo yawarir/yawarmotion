@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import type { HealthResponse } from "@openmotion/shared";
+import type { HealthResponse } from "@yawarmotion/shared";
 
 export interface SmartGuide {
   axis: "x" | "y";

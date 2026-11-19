@@ -3,8 +3,8 @@ import { Terminal, Copy, Check } from "lucide-react";
 import { Reveal } from "./shared/Reveal";
 
 const COMMANDS = [
-  { prompt: "$", text: "git clone https://github.com/Yuan-ManX/open-motion.git", delay: 30 },
-  { prompt: "$", text: "cd open-motion", delay: 20 },
+  { prompt: "$", text: "git clone https://github.com/Yuan-ManX/yawar-motion.git", delay: 30 },
+  { prompt: "$", text: "cd yawar-motion", delay: 20 },
   { prompt: "$", text: "npm install", delay: 40 },
   { prompt: "$", text: "npm run dev", delay: 30 },
   { prompt: "✓", text: "Frontend ready → http://localhost:4000", delay: 20, success: true },
@@ -46,7 +46,7 @@ export function QuickStart() {
   const { lineIndex, charIndex, done } = useTypewriterSequence();
   const [copied, setCopied] = useState(false);
 
-  const fullCommand = "git clone https://github.com/Yuan-ManX/open-motion.git && cd open-motion && npm install && npm run dev";
+  const fullCommand = "git clone https://github.com/Yuan-ManX/yawar-motion.git && cd yawar-motion && npm install && npm run dev";
 
   const copy = async () => {
     try {
@@ -85,7 +85,7 @@ export function QuickStart() {
                 </div>
                 <div className="flex items-center gap-2 ml-2 text-stone">
                   <Terminal className="w-3.5 h-3.5" />
-                  <span className="font-mono text-xs">bash — open-motion</span>
+                  <span className="font-mono text-xs">bash — yawar-motion</span>
                 </div>
               </div>
               <button

@@ -11,7 +11,7 @@
  * it outputs the patch data the caller should apply to the project store.
  */
 
-import type { Keyframe, MotionComponent } from "@openmotion/shared";
+import type { Keyframe, MotionComponent } from "@yawarmotion/shared";
 
 // ---------------------------------------------------------------------------
 // Types

@@ -7,7 +7,7 @@ import type {
   SkillSummary,
   MotionComponent,
   Easing,
-} from "@openmotion/shared";
+} from "@yawarmotion/shared";
 import { apiGet, apiPost, apiPut, apiPatch, apiDelete } from "./client.js";
 
 export const health = () => apiGet<HealthResponse>("/health");
@@ -3610,7 +3610,7 @@ export const predictIntent = (
 // ---------------------------------------------------------------------------
 // Motion Intelligence panel — dashboard, chronopath, creative context,
 // flow state, heuristics, atelier and manifesto.
-// Types mirror open-motion/src/agent/*.ts (server responses).
+// Types mirror yawar-motion/src/agent/*.ts (server responses).
 // ---------------------------------------------------------------------------
 
 export type SuggestionKind =

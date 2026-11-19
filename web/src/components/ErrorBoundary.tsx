@@ -17,7 +17,7 @@ export class ErrorBoundary extends Component<Props, State> {
   }
 
   componentDidCatch(err: Error, info: ErrorInfo) {
-    console.error("OpenMotion render error:", err, info);
+    console.error("YawarMotion render error:", err, info);
   }
 
   render() {

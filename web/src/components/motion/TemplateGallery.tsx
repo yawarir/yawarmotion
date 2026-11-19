@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
 import { listTemplates } from "../../api/endpoints.js";
-import type { Template } from "@openmotion/shared";
+import type { Template } from "@yawarmotion/shared";
 import { MotionPreview, type MotionPreviewData } from "./MotionPreview.js";
 
 /**

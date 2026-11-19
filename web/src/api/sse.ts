@@ -1,4 +1,4 @@
-import type { ChatEvent } from "@openmotion/shared";
+import type { ChatEvent } from "@yawarmotion/shared";
 import { authHeaders } from "./auth.js";
 
 /**
@@ -18,7 +18,7 @@ export function streamChat(
   (async () => {
     let model: string | undefined;
     try {
-      model = localStorage.getItem("openmotion.selectedModel") ?? undefined;
+      model = localStorage.getItem("yawarmotion.selectedModel") ?? undefined;
     } catch {
       /* localStorage unavailable */
     }
@@ -31,7 +31,7 @@ export function streamChat(
       });
       if (!res.ok || !res.body) {
         if (res.status === 401) {
-          throw new Error("unauthorized — set your OPENMOTION_API_KEY to access the backend");
+          throw new Error("unauthorized — set your YAWARMOTION_API_KEY to access the backend");
         }
         throw new Error(`chat request failed: ${res.status}`);
       }

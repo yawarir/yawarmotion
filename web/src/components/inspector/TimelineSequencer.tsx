@@ -4,7 +4,7 @@ import { useUiStore } from "../../store/uiStore.js";
 import { useChatStore } from "../../store/chatStore.js";
 import { reorderComponents } from "../../api/endpoints.js";
 import { buildMotionDna } from "../../motion/dna.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 const EASING_COLORS: Record<string, string> = {
   BOUNCE: "bg-orange-400",

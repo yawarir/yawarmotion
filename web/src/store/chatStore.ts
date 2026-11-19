@@ -1,6 +1,6 @@
 import { create } from "zustand";
-import type { Message } from "@openmotion/shared";
-import type { ChatEvent } from "@openmotion/shared";
+import type { Message } from "@yawarmotion/shared";
+import type { ChatEvent } from "@yawarmotion/shared";
 import { streamChat } from "../api/sse.js";
 import { listMessages, clearMessages, createComponent, patchComponent } from "../api/endpoints.js";
 import { useProjectStore } from "./projectStore.js";

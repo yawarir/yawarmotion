@@ -2,7 +2,7 @@ import { useCallback } from "react";
 import { useUiStore } from "../../store/uiStore.js";
 import { useProjectStore } from "../../store/projectStore.js";
 import * as api from "../../api/endpoints.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 type AlignAction =
   | "left"

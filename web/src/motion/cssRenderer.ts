@@ -1,5 +1,5 @@
-import type { MotionComponent, Easing, KeyValue, TransformProperty } from "@openmotion/shared";
-import { easingToCss, isTransformProperty } from "@openmotion/shared";
+import type { MotionComponent, Easing, KeyValue, TransformProperty } from "@yawarmotion/shared";
+import { easingToCss, isTransformProperty } from "@yawarmotion/shared";
 
 const RESERVED_STYLE_KEYS = new Set([
   "_content", "_tag", "_label", "_src", "_poster", "_loop", "_muted", "_autoplay", "_controls",

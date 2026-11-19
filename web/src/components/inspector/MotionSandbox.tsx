@@ -1,8 +1,8 @@
 import { useState, useMemo } from "react";
 import { useProjectStore } from "../../store/projectStore.js";
 import { useChatStore } from "../../store/chatStore.js";
-import { PRESET_BEZIER } from "@openmotion/shared";
-import type { Easing } from "@openmotion/shared";
+import { PRESET_BEZIER } from "@yawarmotion/shared";
+import type { Easing } from "@yawarmotion/shared";
 
 const PRESET_NAMES = [
   "linear", "ease", "ease-in", "ease-out", "ease-in-out",

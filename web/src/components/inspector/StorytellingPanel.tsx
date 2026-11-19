@@ -303,6 +303,6 @@ export function StorytellingPanel() {
 }
 
 function getAuthHeaders(): Record<string, string> {
-  const key = typeof localStorage !== "undefined" ? localStorage.getItem("openmotion_api_key") : null;
+  const key = typeof localStorage !== "undefined" ? localStorage.getItem("yawarmotion_api_key") : null;
   return key ? { "X-API-Key": key } : {};
 }

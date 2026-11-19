@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import type { Keyframe, MotionComponent } from "@openmotion/shared";
+import type { Keyframe, MotionComponent } from "@yawarmotion/shared";
 
 interface PropertyKeyframesProps {
   component: MotionComponent;

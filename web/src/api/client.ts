@@ -28,7 +28,7 @@ async function request<T>(method: string, path: string, body?: unknown): Promise
       /* ignore */
     }
     if (res.status === 401) {
-      msg = "unauthorized — set your OPENMOTION_API_KEY to access the backend";
+      msg = "unauthorized — set your YAWARMOTION_API_KEY to access the backend";
     }
     throw new ApiError(res.status, msg);
   }

@@ -6,7 +6,7 @@ import { renderSpec } from "../../motion/cssRenderer.js";
 import { useLayoutFlip } from "../../hooks/useMotionValue.js";
 import { canvasFlipRegistry } from "../../motion/layoutAnimations.js";
 import * as api from "../../api/endpoints.js";
-import type { Keyframe } from "@openmotion/shared";
+import type { Keyframe } from "@yawarmotion/shared";
 import { AlignmentToolbar } from "./AlignmentToolbar.js";
 import { SelectionOverlay } from "./SelectionOverlay.js";
 import { QuickActionBar } from "./QuickActionBar.js";

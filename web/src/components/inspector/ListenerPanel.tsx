@@ -1,7 +1,7 @@
 import { useState, useCallback } from "react";
 import { useProjectStore } from "../../store/projectStore.js";
 import * as api from "../../api/endpoints.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 interface ListenerAction {
   type: "applyState" | "playAnimation" | "setProperty";

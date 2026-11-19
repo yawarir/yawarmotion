@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useMemo } from "react";
 import * as api from "../../api/endpoints.js";
 import type { RegistryModel, ProvidersStatus } from "../../api/endpoints.js";
 
-const STORAGE_KEY = "openmotion.selectedModel";
+const STORAGE_KEY = "yawarmotion.selectedModel";
 
 /** Persist the user's model choice across sessions. */
 export function getSelectedModel(): string | null {

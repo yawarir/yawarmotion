@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import type { Skill, SkillSummary } from "@openmotion/shared";
-import { EASING_PRESETS } from "@openmotion/shared";
+import type { Skill, SkillSummary } from "@yawarmotion/shared";
+import { EASING_PRESETS } from "@yawarmotion/shared";
 import * as api from "../../api/endpoints.js";
 import type { CapabilityManifest } from "../../api/endpoints.js";
 

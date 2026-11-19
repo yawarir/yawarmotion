@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, useMemo, useCallback } from "react";
 import { useChatStore, type GoalNode } from "../../store/chatStore.js";
 import { useProjectStore } from "../../store/projectStore.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 import { buildMotionDna, diffDna } from "../../motion/dna.js";
 import * as api from "../../api/endpoints.js";
 import { ModelSelector } from "./ModelSelector.js";

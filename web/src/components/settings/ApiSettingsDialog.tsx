@@ -253,7 +253,7 @@ export function ApiSettingsDialog() {
 
   const handleSaveOmKey = () => {
     setApiKey(omApiKey.trim());
-    setSuccess(omApiKey.trim() ? "OpenMotion API key saved to browser" : "OpenMotion API key cleared");
+    setSuccess(omApiKey.trim() ? "YawarMotion API key saved to browser" : "YawarMotion API key cleared");
   };
 
   const handleModeChange = async (newMode: string) => {
@@ -392,10 +392,10 @@ export function ApiSettingsDialog() {
               <section className="bg-panel2/30 border border-edge/50 rounded-lg p-3 space-y-3">
                 <div className="text-xs uppercase tracking-wide text-gray-500">General</div>
 
-                {/* OpenMotion API Key */}
+                {/* YawarMotion API Key */}
                 <div className="flex items-center gap-2">
                   <div className="w-44 flex-shrink-0">
-                    <div className="text-xs text-gray-300">OpenMotion API Key</div>
+                    <div className="text-xs text-gray-300">YawarMotion API Key</div>
                     <div className="text-[9px] text-gray-600 font-mono">X-API-Key header</div>
                   </div>
                   <input

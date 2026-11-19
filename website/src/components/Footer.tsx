@@ -8,16 +8,16 @@ const LINKS = {
     { label: "Skills", href: "#top" },
   ],
   developers: [
-    { label: "GitHub", href: "https://github.com/Yuan-ManX/open-motion" },
-    { label: "Documentation", href: "https://github.com/Yuan-ManX/open-motion#readme" },
-    { label: "Contributing", href: "https://github.com/Yuan-ManX/open-motion/blob/main/CONTRIBUTING.md" },
-    { label: "License", href: "https://github.com/Yuan-ManX/open-motion/blob/main/LICENSE" },
+    { label: "GitHub", href: "https://github.com/Yuan-ManX/yawar-motion" },
+    { label: "Documentation", href: "https://github.com/Yuan-ManX/yawar-motion#readme" },
+    { label: "Contributing", href: "https://github.com/Yuan-ManX/yawar-motion/blob/main/CONTRIBUTING.md" },
+    { label: "License", href: "https://github.com/Yuan-ManX/yawar-motion/blob/main/LICENSE" },
   ],
   community: [
-    { label: "Star History", href: "https://star-history.com/#Yuan-ManX/open-motion&Date" },
-    { label: "Issues", href: "https://github.com/Yuan-ManX/open-motion/issues" },
-    { label: "Pull Requests", href: "https://github.com/Yuan-ManX/open-motion/pulls" },
-    { label: "Discussions", href: "https://github.com/Yuan-ManX/open-motion/discussions" },
+    { label: "Star History", href: "https://star-history.com/#Yuan-ManX/yawar-motion&Date" },
+    { label: "Issues", href: "https://github.com/Yuan-ManX/yawar-motion/issues" },
+    { label: "Pull Requests", href: "https://github.com/Yuan-ManX/yawar-motion/pulls" },
+    { label: "Discussions", href: "https://github.com/Yuan-ManX/yawar-motion/discussions" },
   ],
 };
 
@@ -33,7 +33,7 @@ export function Footer() {
           {/* 品牌 */}
           <div className="md:col-span-2">
             <h3 className="font-display text-2xl font-bold gradient-text mb-3">
-              OpenMotion
+              YawarMotion
             </h3>
             <p className="text-sm text-stone leading-relaxed max-w-xs">
               The AI-Native Motion Design Platform. Motion as code, conversation as cursor, skill as currency.
@@ -66,7 +66,7 @@ export function Footer() {
 
         {/* 底部 */}
         <div className="flex items-center justify-between pt-8 border-t border-edge">
-          <span className="text-xs text-slate font-mono">© 2026 OpenMotion</span>
+          <span className="text-xs text-slate font-mono">© 2026 YawarMotion</span>
           <a
             href="#top"
             className="group inline-flex items-center gap-1.5 text-slate hover:text-cinnabar transition-colors"

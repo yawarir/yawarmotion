@@ -7,7 +7,7 @@ import {
   type TransformProperty,
   TRANSFORM_PROPERTIES,
   NON_TRANSFORM_PROPERTIES,
-} from "@openmotion/shared";
+} from "@yawarmotion/shared";
 import { buildMotionDna } from "../../motion/dna.js";
 import { useProjectStore } from "../../store/projectStore.js";
 import { useUiStore } from "../../store/uiStore.js";

@@ -4,8 +4,8 @@ import { Reveal } from "./shared/Reveal";
 
 const FAQS = [
   {
-    q: "What makes OpenMotion different from Figma Motion?",
-    a: "OpenMotion is open-source, runs locally, and treats motion as a transferable unit — not a project file. Every animation you craft can be packaged as a skill and handed to any AI agent for reuse. The same artifact that runs in your browser is the artifact you ship.",
+    q: "What makes YawarMotion different from Figma Motion?",
+    a: "YawarMotion is open-source, runs locally, and treats motion as a transferable unit — not a project file. Every animation you craft can be packaged as a skill and handed to any AI agent for reuse. The same artifact that runs in your browser is the artifact you ship.",
   },
   {
     q: "Do I need an API key to start?",
@@ -20,7 +20,7 @@ const FAQS = [
     a: "Any animation can be packaged as a self-contained skill via the API. A skill carries the full motion definition — easing, timing, keyframes — and can be invoked by any AI agent through a single call. Skills persist in the database and flow across projects, teams, and agent workflows.",
   },
   {
-    q: "Is OpenMotion agent-native or human-first?",
+    q: "Is YawarMotion agent-native or human-first?",
     a: "Both. The platform exposes motion as a first-class programmable surface — queryable, editable, and composable through natural language and structured calls alike. Humans describe intent; agents execute precision. The timeline is always there when you want manual control.",
   },
   {
@@ -28,7 +28,7 @@ const FAQS = [
     a: "Three layers: a TypeScript agent with 22 tools, an Express backend with SQLite persistence and SSE streaming, and a React frontend with a live canvas and timeline. The MCP server exposes motion context to any agentic coding tool. All MIT-licensed and self-hostable.",
   },
   {
-    q: "Can I integrate OpenMotion with my existing AI tools?",
+    q: "Can I integrate YawarMotion with my existing AI tools?",
     a: "Yes. The MCP server (stdio + streamable-http) delivers animation code and context to any MCP-compatible agent — Claude Code, Cursor, Codex, and others. All values — ease, timing, transforms — are preserved end to end.",
   },
 ];

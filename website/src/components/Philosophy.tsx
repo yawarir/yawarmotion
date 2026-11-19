@@ -45,7 +45,7 @@ export function Philosophy() {
               Three ideas that <span className="gradient-text">change everything</span>
             </h2>
             <p className="section-subtitle">
-              OpenMotion rethinks motion design from first principles
+              YawarMotion rethinks motion design from first principles
             </p>
             <div className="mt-6">
               <InkBrush className="max-w-xs mx-auto" />

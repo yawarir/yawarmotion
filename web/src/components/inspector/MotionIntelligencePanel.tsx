@@ -2,7 +2,7 @@ import { useState, useCallback, useEffect } from "react";
 import { useProjectStore } from "../../store/projectStore.js";
 import { useChatStore } from "../../store/chatStore.js";
 import { getIntelligenceSummary, predictChronopath, analyzeCreativeContext, getFlowState, runHeuristics, getAtelierReport, generateManifesto, type IntelligenceSummary, type ChronopathReport, type CreativeContextReport, type FlowStateSnapshot, type HeuristicsReport, type AtelierReport, type AtelierManifesto } from "../../api/endpoints.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 interface IntelligenceReport {
   emotion?: {
@@ -4441,6 +4441,6 @@ function DnaRow({ label, value }: { label: string; value: string }) {
 }
 
 function getAuthHeaders(): Record<string, string> {
-  const key = typeof localStorage !== "undefined" ? localStorage.getItem("openmotion_api_key") : null;
+  const key = typeof localStorage !== "undefined" ? localStorage.getItem("yawarmotion_api_key") : null;
   return key ? { "X-API-Key": key } : {};
 }

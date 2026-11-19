@@ -1,4 +1,4 @@
-const STORAGE_KEY = "openmotion:api-key";
+const STORAGE_KEY = "yawarmotion:api-key";
 
 export function getApiKey(): string | null {
   try {

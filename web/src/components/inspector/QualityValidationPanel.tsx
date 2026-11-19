@@ -1,5 +1,5 @@
 import React from "react";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 export interface QualityFindingLite {
   id: string;

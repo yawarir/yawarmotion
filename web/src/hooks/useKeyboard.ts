@@ -102,14 +102,14 @@ export function useKeyboard() {
                 easing: before.easing, durationMs: before.durationMs, delayMs: before.delayMs,
                 iterationCount: before.iterationCount, direction: before.direction,
                 keyframes: before.keyframes, style: before.style,
-              } as Partial<import("@openmotion/shared").MotionComponent>);
+              } as Partial<import("@yawarmotion/shared").MotionComponent>);
               useProjectStore.getState().addComponentLocal({ ...b, ...{ easing: before.easing, durationMs: before.durationMs, delayMs: before.delayMs, iterationCount: before.iterationCount, direction: before.direction, keyframes: before.keyframes, style: before.style } } as never);
               const a = await api.createComponent(projectId, { name: after.name });
               await api.patchComponent(projectId, a.id, {
                 easing: after.easing, durationMs: after.durationMs, delayMs: after.delayMs,
                 iterationCount: after.iterationCount, direction: after.direction,
                 keyframes: after.keyframes, style: after.style,
-              } as Partial<import("@openmotion/shared").MotionComponent>);
+              } as Partial<import("@yawarmotion/shared").MotionComponent>);
               useProjectStore.getState().addComponentLocal({ ...a, ...{ easing: after.easing, durationMs: after.durationMs, delayMs: after.delayMs, iterationCount: after.iterationCount, direction: after.direction, keyframes: after.keyframes, style: after.style } } as never);
               await useProjectStore.getState().loadProject(projectId);
               useUiStore.getState().selectComponent(a.id);

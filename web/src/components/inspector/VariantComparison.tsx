@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { useProjectStore } from "../../store/projectStore.js";
 import { useChatStore } from "../../store/chatStore.js";
 import { buildMotionDna, diffDna } from "../../motion/dna.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 interface VariantEntry {
   id: string;

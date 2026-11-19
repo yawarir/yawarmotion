@@ -4,7 +4,7 @@ import { useUiStore } from "../../store/uiStore.js";
 import { useClipboardStore } from "../../store/clipboardStore.js";
 import { buildMotionDna } from "../../motion/dna.js";
 import * as api from "../../api/endpoints.js";
-import type { MotionComponent } from "@openmotion/shared";
+import type { MotionComponent } from "@yawarmotion/shared";
 
 function componentSpan(durationMs: number, delayMs: number, iterationCount: number | "infinite"): number {
   const iters = iterationCount === "infinite" ? 1 : Number(iterationCount) || 1;
